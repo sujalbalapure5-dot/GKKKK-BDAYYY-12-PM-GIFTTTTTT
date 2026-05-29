@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>12 PM — A Place For Your Heart ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fff7fb;
+overflow-x:hidden;
+color:#2b1b26;
+position:relative;
+min-height:100vh;
+}
+
+/* background */
+
+.bg{
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at top left,#ffb6d555,transparent 30%),
+radial-gradient(circle at bottom right,#ffdce955,transparent 30%),
+linear-gradient(135deg,#fff7fb,#fff0f6,#fff8fc);
+z-index:-3;
+}
+
+/* glow */
+
+.glow{
+position:fixed;
+width:420px;
+height:420px;
+border-radius:50%;
+background:#ff9bc7;
+filter:blur(120px);
+opacity:0.25;
+animation:move 8s ease-in-out infinite;
+z-index:-2;
+}
+
+.glow2{
+right:-100px;
+bottom:-100px;
+animation-delay:3s;
+}
+
+@keyframes move{
+
+0%,100%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-25px);
+}
+
+}
+
+/* floating hearts */
+
+.heart{
+position:fixed;
+bottom:-30px;
+pointer-events:none;
+animation:floatUp linear forwards;
+opacity:0.8;
+z-index:-1;
+}
+
+@keyframes floatUp{
+
+0%{
+transform:translateY(0) scale(0.5);
+opacity:0;
+}
+
+10%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) scale(1.7);
+opacity:0;
+}
+
+}
+
+/* container */
+
+.container{
+max-width:950px;
+margin:auto;
+padding:70px 18px 120px;
+}
+
+/* hero */
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.tag{
+letter-spacing:8px;
+font-size:0.82rem;
+margin-bottom:25px;
+color:#d15c95;
+opacity:0.75;
+}
+
+.hero h1{
+font-size:clamp(3rem,8vw,6.5rem);
+line-height:1.05;
+margin-bottom:35px;
+
+background:linear-gradient(to right,#ff4f93,#ff91bd,#ffbfd7);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+max-width:800px;
+font-size:1.05rem;
+line-height:2.7;
+opacity:0.92;
+}
+
+/* cards */
+
+.card{
+margin-top:45px;
+padding:50px 40px;
+border-radius:35px;
+
+background:rgba(255,255,255,0.72);
+
+border:1px solid rgba(255,255,255,0.7);
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 10px 40px rgba(255,105,180,0.08);
+
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.title{
+font-size:1.6rem;
+margin-bottom:24px;
+color:#ff4f93;
+}
+
+.text{
+line-height:2.6;
+font-size:1rem;
+opacity:0.9;
+}
+
+/* quote */
+
+.quote{
+margin-top:50px;
+padding:65px 45px;
+border-radius:40px;
+
+background:linear-gradient(
+145deg,
+rgba(255,255,255,0.9),
+rgba(255,255,255,0.72)
+);
+
+text-align:center;
+
+box-shadow:0 10px 40px rgba(255,105,180,0.08);
+}
+
+.quote h2{
+font-size:2rem;
+margin-bottom:30px;
+color:#ff4f93;
+}
+
+.quote p{
+line-height:2.7;
+font-size:1.08rem;
+}
+
+/* footer */
+
+.footer{
+margin-top:70px;
+text-align:center;
+line-height:2.5;
+color:#b24c7e;
+opacity:0.8;
+padding-bottom:30px;
+}
+
+/* mobile */
+
+@media(max-width:650px){
+
+.hero p,
+.text,
+.quote p{
+font-size:0.94rem;
+line-height:2.2;
+}
+
+.card,
+.quote{
+padding:32px 22px;
+}
+
+.quote h2{
+font-size:1.5rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="glow"></div>
+<div class="glow glow2"></div>
+
+<div class="container">
+
+<section class="hero">
+
+<div class="tag">
+12 PM LOVE LETTER
+</div>
+
+<h1>
+A Place For<br>
+Your Heart ❤️
+</h1>
+
+<p>
+
+Hi baby ❤️
+
+This gift is different.
+
+Not loud.
+Not dramatic.
+Not something flashy.
+
+Just soft.
+
+Because sometimes I think you spend so much time being strong for everyone else that you forget your own heart needs comfort too.
+
+So this website exists for one reason only:
+
+to make you pause for a few minutes and feel loved gently.
+
+</p>
+
+</section>
+
+<div class="card">
+
+<div class="title">
+🌸 Things I Hope Life Gives You
+</div>
+
+<div class="text">
+
+A peaceful mind.
+
+A future you feel proud of.
+
+People who genuinely value your heart.
+
+A career that makes you feel fulfilled.
+
+Moments where your smile becomes effortless.
+
+And a life where you stop doubting yourself so much.
+
+Because honestly?
+
+You deserve beautiful things.
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="title">
+☀️ Things You Don’t Realise About Yourself
+</div>
+
+<div class="text">
+
+You make people feel emotionally safe.
+
+Your presence feels comforting.
+
+You are much stronger than you think.
+
+And even on difficult days,
+you still somehow continue trying.
+
+That strength inside you is rare.
+
+</div>
+
+</div>
+
+<div class="quote">
+
+<h2>
+❤️ One Important Reminder
+</h2>
+
+<p>
+
+You do not always have to be strong.
+
+You are allowed to rest.
+Allowed to cry.
+Allowed to feel confused.
+Allowed to need reassurance sometimes.
+
+The world may expect you to carry everything quietly…
+
+but I hope your heart always finds places where it can finally relax.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="title">
+💌 If Future You Reads This One Day
+</div>
+
+<div class="text">
+
+I hope life became softer for you.
+
+I hope all your hard work paid off.
+
+I hope you finally became proud of yourself.
+
+And I hope you never forgot that during your 21st birthday,
+there was someone who looked at you and genuinely believed:
+
+“this girl is going to become something beautiful.” ❤️
+
+</div>
+
+</div>
+
+<div class="footer">
+
+No matter how difficult life becomes later…
+
+I hope you never forget how loved you were on this birthday. ❤️
+
+<br><br>
+
+— Sujal
+
+</div>
+
+</div>
+
+<script>
+
+/* floating hearts */
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+const hearts=["❤️","💖","💕","💘","🌸"];
+
+heart.innerHTML=
+hearts[Math.floor(Math.random()*hearts.length)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=
+(Math.random()*22+12)+"px";
+
+heart.style.animationDuration=
+(Math.random()*4+5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},9000);
+
+}
+
+setInterval(createHeart,240);
+
+</script>
+
+</body>
+</html>
